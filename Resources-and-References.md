@@ -10,4 +10,8 @@ This section includes **useful external resources** that complement your underst
 - [The WikiText Dataset](https://blog.eleuther.ai/wikitext/)
 - [Healthcare Datasets on Kaggle](https://www.kaggle.com/datasets)
 
+#### Data Architecture Samples for Production Setting:
+![data-architecture-sample](https://github.com/user-attachments/assets/c961fa07-5228-4bac-bffe-794e1b0d7995)
+
+
 ---
